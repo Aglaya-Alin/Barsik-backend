@@ -18,7 +18,9 @@ jobs:
         distribution: 'temurin'
         cache: maven
     - name: Test with Maven
-      run: mvn test
+      run: |
+        cd ./backend 
+        mvn test
       
     - name: Info type
       run: echo "all tests passed on commit${{ github.sha }} "
