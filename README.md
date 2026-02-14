@@ -1,3 +1,4 @@
+[![Java CI with Maven](https://github.com/Aglaya-Alin/Barsik-BE/actions/workflows/my-pipeline1.yml/badge.svg)](https://github.com/Aglaya-Alin/Barsik-BE/actions/workflows/my-pipeline1.yml)
 # Описание проекта
 
 
